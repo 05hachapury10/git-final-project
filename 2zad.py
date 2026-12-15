@@ -16,3 +16,8 @@ def assign_stats():
     for stat in stat_names:
         stats[stat] = roll_dice(6) + roll_dice(6) + roll_dice(6)
     return stats
+
+
+def generate_race():
+    races = ["Человек", "Эльф", "Дварф", "Полурослик", "Тифлинг", "Орк"]
+    return random.choice(races)
