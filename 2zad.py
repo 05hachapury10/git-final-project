@@ -5,5 +5,14 @@ def generate_name():
     names = ["Арагорн", "Леголас", "Гэндальф", "Торин", "Эовин", "Лилит", "Рейстлин"]
     return random.choice(names)
 
+
 def roll_dice(sides=6):
     return random.randint(1, sides)
+
+
+def assign_stats():
+    stat_names = ["Сила", "Ловкость", "Телосложение", "Интеллект", "Мудрость", "Харизма"]
+    stats = {}
+    for stat in stat_names:
+        stats[stat] = roll_dice(6) + roll_dice(6) + roll_dice(6)
+    return stats
