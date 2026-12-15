@@ -21,3 +21,8 @@ def assign_stats():
 def generate_race():
     races = ["Человек", "Эльф", "Дварф", "Полурослик", "Тифлинг", "Орк"]
     return random.choice(races)
+
+
+def generate_class():
+    classes = ["Воин", "Маг", "Плут", "Жрец", "Следопыт", "Бард"]
+    return random.choice(classes)
