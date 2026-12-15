@@ -30,3 +30,17 @@ def generate_class():
 
 def calculate_modifier(stat_value):
     return (stat_value - 10) // 2
+
+
+def generate_backstory():
+    beginnings = [
+        "Вырос в трущобах большого города и",
+        "Был изгнан из родного клана, поэтому",
+        "С детства изучал древние свитки и"
+    ]
+    endings = [
+        "теперь ищет способ вернуть утраченную честь.",
+        "путешествует по миру в поисках редких артефактов.",
+        "никому не доверяет, кроме своего верного оружия."
+    ]
+    return f"{random.choice(beginnings)} {random.choice(endings)}"
