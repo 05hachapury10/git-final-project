@@ -44,3 +44,28 @@ def generate_backstory():
         "никому не доверяет, кроме своего верного оружия."
     ]
     return f"{random.choice(beginnings)} {random.choice(endings)}"
+
+
+def format_character_card(name, race, char_class, stats, backstory):
+    card = f"=== КАРТОЧКА ПЕРСОНАЖА ===\n"
+    card += f"Имя: {name} | Раса: {race} | Класс: {char_class}\n"
+    card += "--- Характеристики ---\n"
+    for stat, val in stats.items():
+        mod = calculate_modifier(val)
+        sign = "+" if mod >= 0 else ""
+        card += f"{stat}: {val} ({sign}{mod})\n"
+    card += f"--- История ---\n{backstory}\n"
+    return card
+
+
+def main():
+    name = generate_name()
+    race = generate_race()
+    char_class = generate_class()
+    stats = assign_stats()
+    backstory = generate_backstory()
+    print(format_character_card(name, race, char_class, stats, backstory))
+
+
+if __name__ == "__main__":
+    main()
