@@ -26,3 +26,7 @@ def generate_race():
 def generate_class():
     classes = ["Воин", "Маг", "Плут", "Жрец", "Следопыт", "Бард"]
     return random.choice(classes)
+
+
+def calculate_modifier(stat_value):
+    return (stat_value - 10) // 2
